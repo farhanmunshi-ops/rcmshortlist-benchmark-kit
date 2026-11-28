@@ -31,3 +31,14 @@ Connect any MCP-compatible AI client directly to `https://rcmshortlist.com/mcp` 
 
 ## License
 Code: MIT. Benchmark dataset (`data/2026-specialty-rcm-benchmarks.json`): CC BY 4.0.
+
+## Live AI Agent & Protocol Endpoints
+
+Zero-authentication, read-only endpoints live on `https://rcmshortlist.com` for RCMShortlist zero-PHI specialty medical billing & ERA 835 CARC/RARC decoder:
+
+| Protocol | Endpoint | Notes |
+|---|---|---|
+| **Remote MCP** (Streamable HTTP) | `https://rcmshortlist.com/mcp` | JSON-RPC `initialize`, `tools/list`, `tools/call` (`/.well-known/mcp.json`) |
+| **Microsoft NLWeb v0.5** | `https://rcmshortlist.com/ask?query=...` | Natural-language retrieval returning Schema.org JSON |
+| **Google A2A Agent Card** | `https://rcmshortlist.com/.well-known/agent-card.json` | Machine-readable agent capabilities & skills |
+| **Edge Markdown** | `Accept: text/markdown` or `?format=md` | Clean token-counted markdown with `x-markdown-tokens` header |
