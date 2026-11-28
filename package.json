@@ -1,0 +1,16 @@
+{
+  "name": "rcmshortlist-benchmark-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-PHI CLI and 2026 open benchmark dataset for Specialty x EHR medical billing fees, in-house vs. outsourced RCM modeling, and 90+ day A/R aging audits — by RCMShortlist.com.",
+  "bin": {
+    "rcmshortlist-bench": "./bin/rcmshortlist-bench.mjs"
+  },
+  "keywords": ["medical-billing", "rcm", "healthcare", "aba-therapy", "dermatology", "ehr", "centralreach", "modmed", "mcp"],
+  "homepage": "https://rcmshortlist.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/farhanmunshi-ops/rcmshortlist-benchmark-kit.git"
+  },
+  "license": "MIT"
+}
