@@ -1,0 +1,12 @@
+Category,Criterion,Weight_Points,Vendor_A_Score_0_to_5,Vendor_B_Score_0_to_5,Vendor_C_Score_0_to_5,Mandatory_Zero_PHI_Verification
+Effective Fee & Pass-Throughs,Base Percentage of Pure Net Collections (Cosmetic & Front-Desk Copay Carve-Outs),15,,,,Written fee-base definition excluding self-pay/cosmetic
+Effective Fee & Pass-Throughs,Monthly Minimum Retainer Transparency & Small-Month Protection,5,,,,Written monthly minimum schedule ($0 or waived at volume)
+Effective Fee & Pass-Throughs,Clearinghouse / Patient Statement / Credentialing / Setup Fee Transparency,10,,,,Itemized pass-through schedule with zero hidden markups
+Specialty & EHR Coding Fluency,Active Client Volume in Practice Exact Specialty & Native EHR Login,15,,,,3 specialty + EHR references; zero forced EHR migration
+Specialty & EHR Coding Fluency,Certified Specialty Coders (CPCD / COSC / CCC) & Denial Appeal Workflow,15,,,,Proof of CO-197 / CO-97 / CO-151 appeal turnaround SLAs
+HIPAA BAA & OIG Compliance,Signed HIPAA BAA (45 CFR 164.504(e)) & <=10-Day Breach Notice SLA,10,,,,Executed BAA template reviewed by practice counsel
+HIPAA BAA & OIG Compliance,Written Onshore vs. Offshore Staffing Disclosure & Medicare Offshore Attestation,5,,,,45 CFR 164.504(e)(2)(ii)(D) subcontractor geography attestation
+HIPAA BAA & OIG Compliance,HHS OIG LEIE Exclusion Screening & Flat FMV Fee Compliance,5,,,,Clean OIG LEIE lookup + written monthly staff screening policy
+Contract Exit & SLA Governance,100% Practice Ownership of EHR / PM / Clearinghouse Under Practice Tax ID,10,,,,Zero data-hostage or proprietary PM lock-in clauses
+Contract Exit & SLA Governance,60-Day Mutual Exit Notice & Capped 60-90 Day Tail on Worked Pre-Exit Claims Only,5,,,,Redlined Term Termination & Run-Out clause
+Contract Exit & SLA Governance,$25-$50 Owner Approval Cap on Non-Contractual Write-Offs + Monthly Aging Reports,5,,,,Written write-off ceiling & monthly 0-120+ day A/R SLA
